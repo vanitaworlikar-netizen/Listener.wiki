@@ -31,11 +31,12 @@
 
 **To add a network address in a listener, we define the protocol, host (IP address), and port number inside the ADDRESS section of the listener configuration file (listener.ora).**
 
-<img width="1355" height="599" alt="image" src="https://github.com/user-attachments/assets/5374cc67-f1f7-432f-b623-2cccf1cd0a4b" />
+<img width="1361" height="595" alt="image" src="https://github.com/user-attachments/assets/95ef65d7-0f71-4219-b885-2df39747b4fd" />
 
 ***
 
 **I also need to specify the host as the server’s IP address and set the default port to 1522.**
+
 <img width="1363" height="592" alt="image" src="https://github.com/user-attachments/assets/3f2477f7-41de-445d-a856-aeaefbea7432" />
 
 ***
