@@ -91,7 +91,7 @@ To stop the Oracle listener, use the command lsnrctl stop LISTENER, which termin
 
 ***
 
-**We can manage and start the Oracle listener directly using the lsnrctl commands in the terminal without opening the listener prompt. make assignement sentence**
+**We can manage and start the Oracle listener directly using the lsnrctl commands in the terminal without opening the listener prompt.**
 
 <img width="746" height="433" alt="image" src="https://github.com/user-attachments/assets/d07ced90-af7f-43cc-9c6d-e57909dc5382" />
 
