@@ -1,0 +1,9 @@
+**Before connecting to a database instance, a user must go through the listener, if the listener is configured for that specific SID (System Identifier). The listener can also perform certain authentication checks, such as verifying the IP address and port number of the client. The listener always runs on the server side, not on the client side.**
+
+***
+
+After starting the database, go to the Linux terminal and execute the command:
+
+<img width="741" height="38" alt="image" src="https://github.com/user-attachments/assets/815a9a57-49f7-4776-b532-6e1218ce6b34" />
+
+<img width="1366" height="637" alt="image" src="https://github.com/user-attachments/assets/663d8e21-76f2-4137-a094-8bbafc5a204d" />
