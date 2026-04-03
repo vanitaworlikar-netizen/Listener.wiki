@@ -31,3 +31,7 @@
 <img width="850" height="573" alt="image" src="https://github.com/user-attachments/assets/ea3c1c32-f6e9-4252-bfa4-ddb323684425" />
 
 ***
+
+**I have created a listener named “LISTENER2”. When creating multiple listeners, they can share the same IP address, but each listener must have a diferent port number.**
+
+***
