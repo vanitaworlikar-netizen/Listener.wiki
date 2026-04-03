@@ -31,7 +31,7 @@
 
 **To add a network address in a listener, we define the protocol, host (IP address), and port number inside the ADDRESS section of the listener configuration file (listener.ora).**
 
-<img width="1352" height="564" alt="image" src="https://github.com/user-attachments/assets/53281618-e51f-47c6-bd01-c8b7444c43b4" />
+<img width="1355" height="599" alt="image" src="https://github.com/user-attachments/assets/5374cc67-f1f7-432f-b623-2cccf1cd0a4b" />
 
 ***
 
