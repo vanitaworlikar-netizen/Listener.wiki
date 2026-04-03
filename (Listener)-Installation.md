@@ -13,3 +13,16 @@
 <img width="1366" height="637" alt="image" src="https://github.com/user-attachments/assets/663d8e21-76f2-4137-a094-8bbafc5a204d" />
 
 ***
+
+**After the dialog box opens, click on “Local”. Inside, you will see the list of listeners. Here, you need to enter or select the listener’s name that you want to configure.**
+
+<img width="849" height="609" alt="image" src="https://github.com/user-attachments/assets/8cd94f12-dc57-4504-8ab2-56f47b2d1a0e" />
+
+***
+
+**Here, I have entered the listener name as “LISTENER2”.**
+
+<img width="839" height="577" alt="image" src="https://github.com/user-attachments/assets/19d4f7f7-0946-4050-9bb3-df42519068b2" />
+
+***
+
