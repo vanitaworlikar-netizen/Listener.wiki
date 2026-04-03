@@ -6,7 +6,10 @@
 
 <img width="741" height="38" alt="image" src="https://github.com/user-attachments/assets/815a9a57-49f7-4776-b532-6e1218ce6b34" />
 
+<img width="775" height="439" alt="image" src="https://github.com/user-attachments/assets/38d5cf0c-0420-48cd-99f6-3df835486f3b" />
+
 ***
+
 
 **After executing netmgr, a dialog box will open on the right-hand side of the screen. This dialog box allows you to configure listeners, service names, and other network settings.**
 
