@@ -41,6 +41,8 @@
 
 ***
 
-**I have created a listener named “LISTENER2”. When creating multiple listeners, they can share the same IP address, but each listener must have a diferent port number.**
+**I have created two listener named “LISTENER2” & LISTENER3. When creating multiple listeners, they can share the same IP address, but each listener must have a diferent port number.**
 
 ***
+
+
