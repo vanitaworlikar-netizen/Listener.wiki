@@ -73,3 +73,19 @@
 
 <img width="1283" height="98" alt="image" src="https://github.com/user-attachments/assets/7d524288-161f-40aa-809a-094e7cb8f444" />
 <img width="1366" height="545" alt="image" src="https://github.com/user-attachments/assets/a9f58551-8f15-4bb5-8257-64f269c8403c" />
+
+***
+
+**After opening the listener.ora file using vi listener.ora to configure the listener, the listener can be started and managed using the lsnrctl command.**
+
+<img width="719" height="182" alt="image" src="https://github.com/user-attachments/assets/028448e2-a285-4067-b8e0-485797b32f7b" />
+
+<img width="763" height="450" alt="image" src="https://github.com/user-attachments/assets/70e24fde-9457-4035-afb7-c0edb4f93016" />
+
+<img width="735" height="419" alt="image" src="https://github.com/user-attachments/assets/6e9f2b37-f2b3-4709-aa69-e73375276d7a" />
+
+***
+To stop the Oracle listener, use the command lsnrctl stop LISTENER, which terminates the listener process and prevents new client connections.
+
+<img width="738" height="96" alt="image" src="https://github.com/user-attachments/assets/700a3e2d-492a-4336-803b-9e4f6d66029d" />
+
