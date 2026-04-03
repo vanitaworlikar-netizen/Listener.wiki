@@ -45,4 +45,9 @@
 
 ***
 
+**After that, click on the Database Service option to view and manage the services associated with the database, which allows clients to connect to the database through the listener.**
+
+<img width="1366" height="592" alt="image" src="https://github.com/user-attachments/assets/5faa5abb-7ec9-4007-bbb2-b4f73afbcb15" />
+
+
 
