@@ -49,5 +49,12 @@
 
 <img width="1366" height="592" alt="image" src="https://github.com/user-attachments/assets/5faa5abb-7ec9-4007-bbb2-b4f73afbcb15" />
 
+***
+
+**While adding a database, we specify the Global Database Name and SID to uniquely identify the database and register it with the listener for client connections.**
+
+<img width="1363" height="597" alt="image" src="https://github.com/user-attachments/assets/fa751fb7-f7a6-4cd0-b40b-6a7b211decf3" />
+
+***
 
 
