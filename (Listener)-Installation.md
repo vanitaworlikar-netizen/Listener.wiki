@@ -64,6 +64,6 @@
 ***
 
 **When a listener is created in Oracle, a configuration file named listener.ora is automatically generated in the network admin directory to store the listener’s settings and network addresses.**
+<img width="1366" height="143" alt="image" src="https://github.com/user-attachments/assets/39a890b9-c9bd-4bdb-a810-1f24bd8a4da0" />
 
-<img width="1366" height="143" alt="image" src="https://github.com/user-attachments/assets/3ecaf9b1-3f18-4d7b-8623-80705b9b066b" />
 
