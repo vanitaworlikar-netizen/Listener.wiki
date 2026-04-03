@@ -26,3 +26,8 @@
 
 ***
 
+**I also need to specify the host as the server’s IP address and set the default port to 1521.**
+
+<img width="850" height="573" alt="image" src="https://github.com/user-attachments/assets/ea3c1c32-f6e9-4252-bfa4-ddb323684425" />
+
+***
