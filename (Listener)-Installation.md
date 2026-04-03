@@ -2,8 +2,14 @@
 
 ***
 
-After starting the database, go to the Linux terminal and execute the command:
+**After starting the database, go to the Linux terminal and execute the command:**
 
 <img width="741" height="38" alt="image" src="https://github.com/user-attachments/assets/815a9a57-49f7-4776-b532-6e1218ce6b34" />
 
+***
+
+**After executing netmgr, a dialog box will open on the right-hand side of the screen. This dialog box allows you to configure listeners, service names, and other network settings.**
+
 <img width="1366" height="637" alt="image" src="https://github.com/user-attachments/assets/663d8e21-76f2-4137-a094-8bbafc5a204d" />
+
+***
