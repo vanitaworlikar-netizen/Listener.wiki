@@ -57,4 +57,8 @@
 
 ***
 
+**Go to the File menu, save the network configuration to apply the changes, and then exit the configuration tool.**
+
+<img width="1334" height="606" alt="image" src="https://github.com/user-attachments/assets/54aeb214-33be-458a-b8eb-3667b286409a" />
+
 
